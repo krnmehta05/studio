@@ -71,10 +71,10 @@ export default function ContactPage() {
                   <div>
                     <h3 className="text-lg font-semibold">Call Us</h3>
                     <a
-                      href="tel:8000093213"
+                      href="tel:+918000093213"
                       className="text-muted-foreground hover:text-primary transition-colors"
                     >
-                      8000093213
+                      +91 8000093213
                     </a>
                   </div>
                 </div>

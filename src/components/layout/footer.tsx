@@ -65,7 +65,7 @@ export function Footer() {
               <li className="text-base">
                 Email: nationalfabrico13@gmail.com
               </li>
-              <li className="text-base">Phone: 8000093213</li>
+              <li className="text-base">Phone: +91 8000093213</li>
             </ul>
           </div>
           <div>
