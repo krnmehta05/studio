@@ -46,7 +46,7 @@ export default function ContactPage() {
                   <div>
                     <h3 className="text-lg font-semibold">Our Address</h3>
                     <p className="text-muted-foreground">
-                      National Fabrico, R.K. Industrial zone 9, Plot no 1, Wankaner State Highway, Ranpur, District Rajkot, Gujarat - 360023
+                      National Fabrico, R.K. Industrial zone 9, Plot no 1, Kuvadva-Wankaner State Highway, Ranpur, District Rajkot, Gujarat - 360023
                     </p>
                   </div>
                 </div>

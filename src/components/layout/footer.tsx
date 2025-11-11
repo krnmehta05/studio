@@ -61,8 +61,7 @@ export function Footer() {
               Contact Us
             </h3>
             <ul className="mt-4 space-y-2 text-muted-foreground">
-              <li className="text-base">R.K. Industrial zone 9, Plot no 1</li>
-              <li className="text-base">Wankaner State Highway, Ranpur, District Rajkot, Gujarat - 360023</li>
+              <li className="text-base">R.K. Industrial zone 9, Plot no 1, Kuvadva-Wankaner State Highway, Ranpur, District Rajkot, Gujarat - 360023</li>
               <li className="text-base">
                 Email: nationalfabrico13@gmail.com
               </li>
