@@ -61,12 +61,12 @@ export function Footer() {
               Contact Us
             </h3>
             <ul className="mt-4 space-y-2 text-muted-foreground">
-              <li className="text-base">123 Industrial Way</li>
-              <li className="text-base">Fabric City, ST 12345</li>
+              <li className="text-base">R.K. Industrial zone 9, Plot no 1</li>
+              <li className="text-base">Wankaner State Highway, Ranpur, District Rajkot, Gujarat - 360023</li>
               <li className="text-base">
-                Email: sales@nationalfabrico.com
+                Email: nationalfabrico13@gmail.com
               </li>
-              <li className="text-base">Phone: (123) 456-7890</li>
+              <li className="text-base">Phone: 8000093213</li>
             </ul>
           </div>
           <div>

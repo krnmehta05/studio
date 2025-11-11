@@ -46,7 +46,7 @@ export default function ContactPage() {
                   <div>
                     <h3 className="text-lg font-semibold">Our Address</h3>
                     <p className="text-muted-foreground">
-                      123 Industrial Way, Fabric City, ST 12345, USA
+                      National Fabrico, R.K. Industrial zone 9, Plot no 1, Wankaner State Highway, Ranpur, District Rajkot, Gujarat - 360023
                     </p>
                   </div>
                 </div>
@@ -57,10 +57,10 @@ export default function ContactPage() {
                   <div>
                     <h3 className="text-lg font-semibold">Email Us</h3>
                     <a
-                      href="mailto:sales@nationalfabrico.com"
+                      href="mailto:nationalfabrico13@gmail.com"
                       className="text-muted-foreground hover:text-primary transition-colors"
                     >
-                      sales@nationalfabrico.com
+                      nationalfabrico13@gmail.com
                     </a>
                   </div>
                 </div>
@@ -71,10 +71,10 @@ export default function ContactPage() {
                   <div>
                     <h3 className="text-lg font-semibold">Call Us</h3>
                     <a
-                      href="tel:+11234567890"
+                      href="tel:8000093213"
                       className="text-muted-foreground hover:text-primary transition-colors"
                     >
-                      (123) 456-7890
+                      8000093213
                     </a>
                   </div>
                 </div>
