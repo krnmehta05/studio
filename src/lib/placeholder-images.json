@@ -2,62 +2,62 @@
   "placeholderImages": [
     {
       "id": "hero-bg",
-      "description": "A close-up of industrial machinery weaving fabric belts.",
-      "imageUrl": "https://images.unsplash.com/photo-1455165814004-1126a7199f9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxpbmR1c3RyaWFsJTIwbWFjaGluZXJ5fGVufDB8fHx8MTc2Mjg0NDczNnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "industrial machinery"
+      "description": "A vibrant display of colorful fabric belts and straps.",
+      "imageUrl": "https://images.unsplash.com/photo-1580828342920-e99df2c56838?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2xvcmZ1bCUyMHN0cmFwc3xlbnwwfHx8fDE3NjI4NTEyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colorful straps"
     },
     {
       "id": "about-us-main",
-      "description": "A wide shot of the National Fabrico factory floor.",
-      "imageUrl": "https://images.unsplash.com/photo-1654703680091-010855f522e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmYWN0b3J5JTIwZmxvb3J8ZW58MHx8fHwxNzYyNzcwMjEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "factory floor"
+      "description": "A state-of-the-art weaving loom in operation at the National Fabrico factory.",
+      "imageUrl": "https://images.unsplash.com/photo-1699817702889-01bc4c1a45d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3ZWF2aW5nJTIwbG9vbXxlbnwwfHx8fDE3NjI4MzU2NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "weaving loom"
     },
     {
       "id": "about-us-home",
-      "description": "A team of engineers collaborating over a blueprint.",
-      "imageUrl": "https://images.unsplash.com/photo-1742112125650-2773716e50f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlbmdpbmVlcnMlMjBjb2xsYWJvcmF0aW5nfGVufDB8fHx8MTc2Mjg0ODYwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "engineers collaborating"
+      "description": "A collection of finished products including bags and belts, showcasing product quality.",
+      "imageUrl": "https://images.unsplash.com/photo-1760624294514-3548bee70d26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0cmF2ZWwlMjBiYWdzfGVufDB8fHx8MTc2Mjg1MTI0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "travel bags"
     },
     {
       "id": "product-1",
-      "description": "A roll of heavy-duty conveyor belt.",
-      "imageUrl": "https://images.unsplash.com/photo-1708793559923-b1d38cdfacf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb252ZXlvciUyMGJlbHR8ZW58MHx8fHwxNzYyNzQ2NzUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "conveyor belt"
+      "description": "A close-up of a car seatbelt buckle and high-tensile webbing.",
+      "imageUrl": "https://images.unsplash.com/photo-1752387874441-2432cd18467c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXIlMjBzZWF0YmVsdHxlbnwwfHx8fDE3NjI4NTEyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car seatbelt"
     },
     {
       "id": "product-2",
-      "description": "A stack of light-duty transmission belts.",
-      "imageUrl": "https://images.unsplash.com/photo-1658740307333-dddedb3a8a6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0cmFuc21pc3Npb24lMjBiZWx0c3xlbnwwfHx8fDE3NjI4NDg2MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "transmission belts"
+      "description": "A stylish backpack with prominent nylon straps.",
+      "imageUrl": "https://images.unsplash.com/photo-1557275112-daa0b58bddc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdHlsaXNoJTIwYmFja3BhY2t8ZW58MHx8fHwxNzYyNzU2NjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stylish backpack"
     },
     {
       "id": "product-3",
-      "description": "A collection of colorful woven fabric straps.",
-      "imageUrl": "https://images.unsplash.com/photo-1750670436725-4a61d50f42a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b3ZlbiUyMHN0cmFwc3xlbnwwfHx8fDE3NjI4NDg2MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "woven straps"
+      "description": "A person wearing a modern woven fabric fashion belt.",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1553802922-5f7e9934e328?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYXNoaW9uJTIwYmVsdHxlbnwwfHx8fDE3NjI4NTEyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion belt"
     },
     {
       "id": "product-4",
-      "description": "A heat-resistant silicone-coated fabric belt.",
-      "imageUrl": "https://images.unsplash.com/photo-1734383524180-3c6f9b21e8e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb2F0ZWQlMjBiZWx0fGVufDB8fHx8MTc2Mjg0ODYwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "coated belt"
+      "description": "A happy dog wearing a colorful and durable collar and leash.",
+      "imageUrl": "https://images.unsplash.com/photo-1617182635496-c5c474367085?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkb2clMjBsZWFzaHxlbnwwfHx8fDE3NjI4NTEyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dog leash"
     },
     {
       "id": "product-5",
-      "description": "A specialized nylon lifting sling.",
-      "imageUrl": "https://images.unsplash.com/photo-1650171457768-3e3d0dfe2a5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGlmdGluZyUyMHNsaW5nfGVufDB8fHx8MTc2Mjg0ODYwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "lifting sling"
+      "description": "A close-up shot of the straps and bindings on a modern athletic shoe.",
+      "imageUrl": "https://images.unsplash.com/photo-1673960508121-3407ffa4bb15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzaG9lJTIwc3RyYXBzfGVufDB8fHx8MTc2Mjg1MTI0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shoe straps"
     },
     {
       "id": "product-6",
-      "description": "A PVC-coated conveyor belt for food processing.",
-      "imageUrl": "https://images.unsplash.com/photo-1759938183096-a0faf04ab7aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmb29kJTIwY29udmV5b3J8ZW58MHx8fHwxNzYyODQ4NjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "food conveyor"
+      "description": "A worker wearing a high-visibility safety jacket with reflective straps.",
+      "imageUrl": "https://images.unsplash.com/photo-1759692072000-e9c6edf6200f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzYWZldHklMjBqYWNrZXR8ZW58MHx8fHwxNzYyODUxMjQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "safety jacket"
     },
     {
       "id": "contact-hero",
-      "description": "A friendly customer service representative on the phone.",
-      "imageUrl": "https://images.unsplash.com/photo-1613963931023-5dc59437c8a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjdXN0b21lciUyMHNlcnZpY2V8ZW58MHx8fHwxNzYyNzgyMTY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "A friendly customer service representative in a modern office, ready to assist.",
+      "imageUrl": "https://images.unsplash.com/photo-1626863905121-3b0c0ed7b94c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjdXN0b21lciUyMHNlcnZpY2V8ZW58MHx8fHwxNzYyNzgyMTY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "customer service"
     }
   ]

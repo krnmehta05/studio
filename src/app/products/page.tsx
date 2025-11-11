@@ -10,8 +10,7 @@ export default function ProductsPage() {
         <div className="container mx-auto text-center">
           <h1 className="text-4xl md:text-5xl font-bold">Our Products</h1>
           <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto text-primary-foreground/80">
-            Browse our extensive catalog of high-performance fabric belts,
-            engineered for reliability and excellence.
+            Browse our extensive catalog of high-performance narrow woven fabrics, engineered for reliability and style.
           </p>
         </div>
       </section>

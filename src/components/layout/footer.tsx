@@ -22,8 +22,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-sm text-muted-foreground max-w-xs">
-              Manufacturing all kinds of fabric belts with a commitment to
-              quality and durability.
+              Weaving high-quality narrow fabrics for the automotive, apparel, and accessory industries.
             </p>
           </div>
           <div>
@@ -65,7 +64,7 @@ export function Footer() {
               <li className="text-base">123 Industrial Way</li>
               <li className="text-base">Fabric City, ST 12345</li>
               <li className="text-base">
-                Email: info@nationalfabrico.com
+                Email: sales@nationalfabrico.com
               </li>
               <li className="text-base">Phone: (123) 456-7890</li>
             </ul>

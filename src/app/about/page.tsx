@@ -9,17 +9,17 @@ const values = [
   {
     icon: <Gem className="h-8 w-8 text-primary" />,
     title: 'Quality',
-    description: 'We are relentless in our pursuit of perfection, ensuring every product that leaves our facility meets the highest standards of quality and performance.',
+    description: 'We are relentless in our pursuit of perfection, ensuring every product that leaves our facility meets the highest standards of strength, durability, and aesthetics.',
   },
   {
     icon: <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-handshake text-primary"><path d="M11 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/><path d="M7 17v-6"/><path d="M13 5a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5"/><path d="M17 5v6"/></svg>,
-    title: 'Integrity',
-    description: 'We conduct our business with unwavering integrity, fostering trust and transparency with our clients, partners, and employees.',
+    title: 'Partnership',
+    description: 'We build lasting relationships with our clients, acting as a collaborative partner to help them achieve their design and manufacturing goals.',
   },
   {
     icon: <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-lightbulb text-primary"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 9 2c0 1.3.5 2.6 1.5 3.5.7.8 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>,
     title: 'Innovation',
-    description: 'We embrace innovation, constantly exploring new technologies and processes to deliver cutting-edge solutions that drive our clients\' success.',
+    description: 'We embrace innovation, constantly exploring new materials, weaves, and technologies to deliver cutting-edge solutions for our clients.',
   },
 ]
 
@@ -32,7 +32,7 @@ export default function AboutPage() {
             About National Fabrico
           </h1>
           <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto text-primary-foreground/80">
-            Pioneering the future of fabric belt manufacturing with passion and precision.
+            Pioneering the future of narrow woven fabrics with passion and precision.
           </p>
         </div>
       </section>
@@ -42,10 +42,10 @@ export default function AboutPage() {
           <div className="space-y-6">
             <h2 className="text-3xl font-bold text-primary">Our Story</h2>
             <p className="text-muted-foreground">
-              Founded in 1995, National Fabrico started as a small workshop with a grand vision: to produce the most reliable and efficient fabric belts in the industry. Fueled by a passion for engineering and a commitment to our customers, we have grown into a nationally recognized manufacturer.
+              Founded in 1995, National Fabrico started as a specialized workshop with a grand vision: to produce the most reliable and stylish narrow woven fabrics in the industry. Fueled by a passion for textiles and a commitment to our customers, we have grown into a nationally recognized manufacturer.
             </p>
             <p className="text-muted-foreground">
-              Over the years, we've expanded our capabilities, invested in state-of-the-art technology, and built a team of dedicated experts. Our journey is a testament to our resilience and our unwavering focus on quality. Today, we serve a diverse range of industries, from heavy mining to delicate food processing, providing solutions that power progress.
+              Today, we serve a diverse range of industries, from automotive safety to high fashion, providing creative solutions that are woven into the products people use every day.
             </p>
           </div>
            <div className="relative aspect-video rounded-lg overflow-hidden shadow-lg">
@@ -68,12 +68,12 @@ export default function AboutPage() {
             <div className="space-y-4 p-8 rounded-lg border">
                 <Target className="h-10 w-10 text-accent" />
                 <h3 className="text-2xl font-bold text-primary">Our Mission</h3>
-                <p className="text-muted-foreground">To empower industries by providing superior fabric belt solutions that enhance efficiency, ensure reliability, and drive success. We are committed to innovation, quality, and building lasting partnerships with our clients.</p>
+                <p className="text-muted-foreground">To empower designers and manufacturers by providing superior woven fabric solutions that enhance product performance, safety, and aesthetic appeal. We are committed to innovation and building lasting client partnerships.</p>
             </div>
              <div className="space-y-4 p-8 rounded-lg border">
                 <Eye className="h-10 w-10 text-accent" />
                 <h3 className="text-2xl font-bold text-primary">Our Vision</h3>
-                <p className="text-muted-foreground">To be the undisputed industry leader in fabric belt manufacturing, recognized globally for our innovative products, exceptional service, and commitment to sustainability and excellence in all that we do.</p>
+                <p className="text-muted-foreground">To be the undisputed industry leader in narrow fabric manufacturing, recognized globally for our innovative products, exceptional service, and commitment to sustainability and excellence in all that we do.</p>
             </div>
           </div>
         </div>

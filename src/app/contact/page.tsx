@@ -23,7 +23,7 @@ export default function ContactPage() {
         <div className="relative z-10 px-4">
           <h1 className="text-4xl md:text-5xl font-bold">Get in Touch</h1>
           <p className="mt-4 text-lg md:text-xl max-w-2xl mx-auto">
-            We're here to help. Contact us for inquiries, quotes, or support.
+            We're here to help. Contact us for custom orders, quotes, or technical support.
           </p>
         </div>
       </section>
@@ -36,7 +36,7 @@ export default function ContactPage() {
                 Contact Information
               </h2>
               <p className="text-muted-foreground">
-                Have a question or need a custom quote? Reach out to us through any of the methods below, or use the form, and our team will get back to you promptly.
+                Have a question or need a custom quote for your project? Reach out to us through any of the methods below, or use the form, and our expert team will get back to you promptly.
               </p>
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
@@ -57,10 +57,10 @@ export default function ContactPage() {
                   <div>
                     <h3 className="text-lg font-semibold">Email Us</h3>
                     <a
-                      href="mailto:info@nationalfabrico.com"
+                      href="mailto:sales@nationalfabrico.com"
                       className="text-muted-foreground hover:text-primary transition-colors"
                     >
-                      info@nationalfabrico.com
+                      sales@nationalfabrico.com
                     </a>
                   </div>
                 </div>
